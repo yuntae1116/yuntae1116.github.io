@@ -1,23 +1,24 @@
 <!DOCTYPE html>
-
 <html lang="en">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#003876" name="theme-color"/>
-<meta content="Yuntae Ju, a researcher at Yonsei University integrating physical activity epidemiology, exercise physiology, wearable data, statistical learning and bioinformatics to study cardiometabolic health and aging." name="description"/>
-<title>Yuntae Ju | Physical Activity Epidemiology &amp; Computational Health Science</title>
-<style>
-    :root {
-      --ink: #12305b;
-      --body: #344760;
-      --muted: #536783;
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#003876" name="theme-color"/>
+  <meta content="Yuntae Ju is a researcher studying physical activity epidemiology, cardiometabolic health, and healthy aging, with interests in wearable phenotyping, bioinformatics, and omics." name="description"/>
+  <title>
+   Yuntae Ju | Physical Activity Epidemiology &amp; Healthy Aging
+  </title>
+  <style>
+   :root {
+      --ink: #102747;
+      --body: #34465d;
+      --muted: #5a6b80;
       --accent: #003876;
       --accent-soft: #edf3fc;
       --line: #dce5f0;
       --surface: #f6f8fc;
       --white: #ffffff;
-      --max-width: 1050px;
+      --max-width: 1120px;
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 90px; }
@@ -31,7 +32,7 @@
     }
     a { color: var(--accent); text-underline-offset: 3px; }
     a:hover { color: #002653; }
-    a:focus-visible { outline: 3px solid #719fe3; outline-offset: 3px; border-radius: 3px; }
+    a:focus-visible { outline: 3px solid #7b9dcc; outline-offset: 3px; border-radius: 3px; }
     .wrap { max-width: var(--max-width); padding: 0 28px; margin: 0 auto; }
     .site-header {
       position: sticky;
@@ -82,12 +83,12 @@
     }
     .button-primary { background: var(--accent); color: white; border: 1px solid var(--accent); }
     .button-primary:hover { background: #002653; color: white; }
-    .button-outline { color: var(--ink); border: 1px solid #b6c7df; background: white; }
+    .button-outline { color: var(--ink); border: 1px solid #bdcbd4; background: white; }
     .button-outline:hover { background: var(--surface); color: var(--ink); }
-    .focus-strip { padding: 22px 0; border-bottom: 1px solid var(--line); background: #f7faff; }
+    .focus-strip { padding: 22px 0; border-bottom: 1px solid var(--line); background: #f8faff; }
     .focus-strip-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .focus-strip strong { font-size: 13px; color: var(--ink); margin-right: 8px; }
-    .chip { display: inline-block; font-size: 12.5px; line-height: 1.3; padding: 7px 11px; border: 1px solid #d5e2f5; border-radius: 100px; color: #234d85; background: var(--accent-soft); }
+    .chip { display: inline-block; font-size: 12.5px; line-height: 1.3; padding: 7px 11px; border: 1px solid #d0dff2; border-radius: 100px; color: #234b80; background: var(--accent-soft); }
     section.content-section { padding: 64px 0 0; }
     .section-heading { margin-bottom: 23px; }
     .section-heading h2 { font-size: 27px; letter-spacing: -.02em; margin: 0 0 7px; }
@@ -122,7 +123,7 @@
     .software-layout h3 { font-size: 20px; margin: 0 0 10px; }
     .software-layout p { margin: 0 0 13px; font-size: 14px; }
     .tech-tags { display: flex; flex-wrap: wrap; gap: 7px; }
-    .tech-tags span { font-size: 12px; border-radius: 5px; background: #e8eef8; color: #3e5575; padding: 4px 9px; }
+    .tech-tags span { font-size: 12px; border-radius: 5px; background: #e9eef2; color: #45566b; padding: 4px 9px; }
     .contact-panel { background: var(--surface); border-radius: 12px; padding: 27px; border: 1px solid var(--line); }
     .contact-panel p { margin: 0 0 10px; }
     footer { color: var(--muted); padding: 48px 0 26px; margin-top: 36px; font-size: 12px; }
@@ -142,236 +143,499 @@
       html { scroll-padding-top: 120px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    /* Responsive layout: all columns and long links may shrink or wrap. */
+    .wrap { width: 100%; padding-inline: clamp(16px, 3.5vw, 32px); }
+    .hero-inner > div, .software-layout > div, .nav-links, .panel, .project, .publication { min-width: 0; }
+    body { overflow-wrap: anywhere; }
+    img { max-width: 100%; }
+    .site-header { background: #003876; border-bottom-color: #002653; }
+    .brand, .nav-links a { color: #fff; }
+    .brand:hover, .nav-links a:hover { color: #dce9ff; }
+    .nav-links { justify-content: flex-end; gap: 12px 19px; }
+    .hero { background: linear-gradient(135deg, #f4f7fc, #ffffff 75%); }
+    .hero-inner { gap: clamp(24px, 4vw, 48px); }
+    .publication.featured { border-color: #b6cbe7; border-left: 4px solid var(--accent); background: #f7faff; }
+    .publication.featured .status { background: #003876; color: white; }
+    .software-image { width: min(38%, 315px); height: auto; aspect-ratio: auto; object-fit: contain; }
+    .button, .chip { max-width: 100%; white-space: normal; }
+    .publication, .panel, .project, .contact-panel, .research-note { padding: clamp(15px, 2.5vw, 24px); }
+    @media (max-width: 1000px) { .nav-links { gap: 9px 13px; } .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 760px) {
+      .site-header { position: static; }
+      html { scroll-padding-top: 16px; }
+      .nav-links { justify-content: flex-start; gap: 10px 15px; }
+      .hero-inner { align-items: flex-start; }
+      .research-grid, .project-grid { grid-template-columns: minmax(0, 1fr); }
+      .software-image { width: 100%; max-width: 420px; }
+    }
+    @media (max-width: 360px) { .action-row { gap: 7px; } .button { padding: 8px 11px; } .nav-links { gap: 8px 12px; } }
   
-/* Responsive sizing: keep all content within the viewport without hiding overflow. */
-:root { --max-width: 1120px; }
-html { -webkit-text-size-adjust: 100%; }
-body { min-width: 0; overflow-wrap: anywhere; }
-.wrap { width: 100%; max-width: var(--max-width); padding-inline: clamp(16px, 4vw, 36px); }
-main, section, article, .panel, .project, .publication, .hero-copy, .software-layout > div, .nav-links, .entry > div { min-width: 0; }
-img { max-width: 100%; }
-.nav-inner { flex-wrap: wrap; gap: 12px 22px; padding-block: 15px; }
-.nav-links { flex: 1 1 auto; justify-content: flex-end; gap: 8px 18px; }
-.nav-links a { white-space: nowrap; }
-.hero { padding-block: clamp(36px, 6vw, 76px); background: linear-gradient(140deg, #fff 25%, #edf3fc 100%); }
-.hero-inner { display: grid; grid-template-columns: minmax(0, 208px) minmax(0, 1fr); gap: clamp(24px, 5vw, 60px); }
-.portrait-block { min-width: 0; text-align: center; }
-.profile-photo { display: block; width: min(100%, 208px); height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 35%; margin-inline: auto; }
-.portrait-block p { font-size: 12px; line-height: 1.5; color: var(--muted); margin: 12px 0 0; }
-.hero h1 { font-size: clamp(36px, 5.8vw, 58px); }
-.hero-subtitle { font-size: clamp(20px, 2.8vw, 29px); letter-spacing: -.02em; }
-.hero-description { color: var(--body); font-size: 16px; }
-.affiliation-line { font-size: 13px; color: var(--muted); margin: 16px 0 0; }
-.affiliation-line span { margin-inline: 3px; }
-.button { max-width: 100%; text-align: center; white-space: normal; }
-.section-heading .eyebrow { margin-bottom: 6px; }
-.section-heading h2 { font-size: clamp(24px, 3vw, 32px); }
-.prose { max-width: 84ch; }
-.research-grid, .experience-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-.project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.project { display: flex; flex-direction: column; gap: 7px; }
-.project-link { display: inline-block; margin-top: auto; padding-top: 7px; font-size: 13px; font-weight: 650; }
-.panel, .project, .publication, .contact-panel { padding: clamp(15px, 2.5vw, 26px); }
-.publication h3 { font-size: clamp(16px, 2vw, 19px); }
-.publication .citation a, .software-doi a, .contact-panel a { overflow-wrap: anywhere; word-break: break-word; }
-.entry { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 14px; border-top: 1px solid var(--line); padding: 13px 0; font-size: 14px; }
-.entry > div { flex: 1 1 220px; }
-.entry strong { color: var(--ink); }
-.entry p { margin: 3px 0 0; font-size: 13px; color: var(--muted); }
-.entry > span { color: var(--muted); font-size: 12px; }
-.experience-grid .panel h3 { margin: 0 0 12px; }
-.research-note p + p { margin-top: 10px; }
-.software-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(16px, 3vw, 28px); align-items: start; }
-.software-image { display: block; width: 100%; height: auto; max-width: 100%; object-fit: contain; }
-.software-doi { margin-top: 15px !important; }
-@media (max-width: 960px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 760px) {
-  html { scroll-padding-top: 16px; }
-  .site-header { position: static; }
-  .nav-inner { align-items: flex-start; flex-direction: column; gap: 10px; }
-  .nav-links { justify-content: flex-start; width: 100%; gap: 8px 15px; }
-  .hero-inner { grid-template-columns: minmax(0, 1fr); }
-  .portrait-block { text-align: left; }
-  .profile-photo { width: clamp(124px, 36vw, 174px); margin-inline: 0; }
-  .portrait-block p { display: none; }
-  .desktop-break { display: none; }
-  .software-layout { grid-template-columns: minmax(0, 1fr); }
-  .software-image { max-width: 100%; }
-  .research-grid, .experience-grid, .project-grid { grid-template-columns: minmax(0, 1fr); }
-  .focus-strip-inner { gap: 7px; }
-  .focus-strip-inner strong { flex: 0 0 100%; }
-  .hero-description { font-size: 15px; }
-}
-@media (max-width: 360px) { .action-row { display: grid; grid-template-columns: minmax(0, 1fr); } .nav-links { gap: 7px 12px; } .entry > div { flex-basis: 100%; } }
-
-/* Yonsei-inspired academic blue palette and featured publication. */
-:root { --royal: #174b91; --navy: #002653; --blue-line: #cbdaf0; }
-.site-header { background: var(--accent); border-bottom: 1px solid var(--navy); }
-.brand, .nav-links a { color: #fff; }
-.brand:hover, .nav-links a:hover { color: #dceaff; }
-.site-header a:focus-visible { outline-color: #dceaff; }
-.hero { background: linear-gradient(135deg, #fff 25%, #edf3fc 100%); }
-.profile-photo { border-color: #fff; box-shadow: 0 6px 25px rgba(0,56,118,.19); }
-#featured { padding-top: clamp(32px, 4vw, 48px); }
-.featured-paper { min-width: 0; background: linear-gradient(120deg, #f0f5fd, #fff 90%); border: 1px solid var(--blue-line); border-left: 5px solid var(--accent); border-radius: 12px; padding: clamp(17px, 3.2vw, 32px); }
-.featured-paper h3 { font-size: clamp(19px, 2.5vw, 27px); line-height: 1.35; margin: 12px 0; letter-spacing: -.018em; }
-.featured-paper p { margin: 9px 0; font-size: 15px; }
-.featured-meta { color: var(--muted); font-size: 14px !important; }
-.featured-paper .status { background: var(--accent); color: white; }
-.featured-stats { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 22px 0 18px; }
-.featured-stat { min-width: 0; border-top: 2px solid var(--blue-line); padding: 10px 0 0; }
-.featured-stat strong { display: block; color: var(--accent); font-size: clamp(22px, 3vw, 30px); line-height: 1.2; font-variant-numeric: tabular-nums; }
-.featured-stat span { display: block; font-size: 12px; color: var(--muted); margin-top: 5px; }
-.featured-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-.publication.featured-listing { border-color: var(--blue-line); border-left: 4px solid var(--accent); background: #f7faff; }
-.publication.featured-listing .status { background: var(--accent); color: white; }
-@media(max-width: 480px) { .featured-stats { grid-template-columns: repeat(2,minmax(0,1fr)); } .featured-stat:last-child { grid-column: 1/-1; } }
-@media(max-width: 320px) { .featured-stats { grid-template-columns: minmax(0,1fr); } }
-</style>
-</head>
-<body>
-<header class="site-header">
-<nav aria-label="Main navigation" class="wrap nav-inner">
-<a class="brand" href="#home">Yuntae Ju</a>
-<div class="nav-links"><a href="#featured">Featured</a><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#software">Software</a><a href="#contact">Contact</a></div>
-</nav>
-</header>
-<main>
-<section class="hero" id="home">
-<div class="wrap hero-inner">
-<div class="portrait-block"><img alt="Portrait of Yuntae Ju" class="profile-photo" height="208" src="profile.jpg" width="208"/><p>Yonsei University<br/>Seoul, Republic of Korea</p></div>
-<div class="hero-copy"><div class="eyebrow">Exercise physiology · Population health · Data science</div><h1>Yuntae Ju</h1><p class="hero-subtitle">Physical Activity Epidemiology &amp;<br class="desktop-break"/> Computational Health Science</p>
-<p class="hero-description">I investigate how human movement, physiological function, and molecular processes shape cardiometabolic health and aging. My research integrates population-based epidemiology, wearable sensor data, interpretable machine learning, and bioinformatics.</p>
-<p class="affiliation-line">Researcher, Yonsei University <span>·</span> Bioinformatician, Seoul National University</p>
-<div class="action-row"><a class="button button-primary" href="#featured">Featured research</a><a class="button button-outline" href="Yuntae_Ju_CV.pdf" rel="noopener noreferrer" target="_blank">Curriculum Vitae (PDF)</a><a class="button button-outline" href="https://scholar.google.com/citations?hl=en&amp;user=ABHRcfkAAAAJ" rel="noopener noreferrer" target="_blank">Google Scholar</a></div></div></div></section><section aria-labelledby="featured-heading" class="wrap content-section" id="featured">
-<div class="section-heading"><div class="eyebrow">Research highlight</div><h2 id="featured-heading">Featured Publication</h2><p>A first-author contribution to population-based physical activity epidemiology.</p></div>
-<article class="featured-paper">
-<span class="status">BMC Public Health · 2026 · First author</span>
-<h3>Physical activity phenotypes identified by latent class analysis and their associations with metabolic syndrome among Korean adults</h3>
-<p class="featured-meta"><strong>Yuntae Ju</strong>, J. Lee, D.-H. Kim &amp; S.-H. Suh · <em>BMC Public Health</em></p>
-<p>Using nationally representative Korean survey data (KNHANES 2022–2024), this study examines how distinct patterns of physical activity are associated with metabolic syndrome beyond a simple active/inactive classification.</p>
-<div aria-label="Key study findings" class="featured-stats"><div class="featured-stat"><strong>15,370</strong><span>Adults in the analysis</span></div><div class="featured-stat"><strong>4</strong><span>Physical activity phenotypes</span></div><div class="featured-stat"><strong>0.63</strong><span>Adjusted odds ratio · Active All-rounders vs. Inactive (95% CI 0.56–0.71)</span></div></div>
-<div class="featured-links"><a class="button button-primary" href="https://doi.org/10.1186/s12889-026-29957-8" rel="noopener noreferrer" target="_blank">Read the open-access article</a><a class="button button-outline" href="#publications">All publications</a></div>
-<p class="featured-meta">DOI: <a href="https://doi.org/10.1186/s12889-026-29957-8" rel="noopener noreferrer" target="_blank">10.1186/s12889-026-29957-8</a></p>
-</article></section>
-<div aria-label="Research themes" class="focus-strip"><div class="wrap focus-strip-inner"><strong>Research focus</strong><span class="chip">Physical Activity Epidemiology</span><span class="chip">Wearables &amp; Digital Health</span><span class="chip">Cardiometabolic Health &amp; Aging</span><span class="chip">Molecular Epidemiology</span><span class="chip">Machine Learning &amp; Bioinformatics</span></div></div>
-<section class="wrap content-section" id="about"><div class="section-heading"><div class="eyebrow">Background &amp; perspective</div><h2>About Me</h2></div><div class="prose">
-<p>I am a researcher at Yonsei University with interdisciplinary training in <strong>exercise physiology, physical education, economics, and quantitative research methods</strong>. I am particularly interested in understanding why people with apparently similar levels of physical activity experience different cardiometabolic and functional health outcomes.</p>
-<p>My work moves beyond conventional measures of activity volume to examine how movement is accumulated, distributed, and organized over time. Using population-based data and accelerometry, I study activity phenotypes, movement variability, bout duration, metabolic risk, and physical function. My first-author study in <em>BMC Public Health</em> characterized physical activity phenotypes in 15,370 Korean adults using latent class analysis.</p>
-<p>In parallel, I work as a bioinformatician in the School of Biological Sciences at Seoul National University and collaborate with the Department of Rehabilitation Medicine at Kyung Hee University. My computational experience spans longitudinal performance prediction, interpretable machine learning, RNA sequencing, DNA methylation analysis, and research software development.</p>
-<p>My long-term goal is to connect <strong>behavioral, physiological, and molecular phenotypes</strong> to explain heterogeneity in cardiometabolic health and aging. I aim to use rigorous epidemiologic designs and computational methods to identify meaningful health signals and understand how they change over time. My current genomics work is in plant epigenetics; applying these skills to human molecular epidemiology is a future research direction.</p></div>
-<div class="research-note"><h3>Research perspective</h3><p>Rather than treating artificial intelligence as an end in itself, I use computational tools to address questions grounded in exercise physiology, epidemiology, and biological mechanisms.</p></div></section>
-<section class="wrap content-section" id="research"><div class="section-heading"><div class="eyebrow">Scientific questions</div><h2>Research Interests</h2><p>Connecting movement behavior with physiological and molecular indicators of health.</p></div><div class="research-grid">
-<article class="panel"><div class="panel-number">01 · EXPOSURE</div><h3>Physical Activity Epidemiology &amp; Wearable Phenotyping</h3><p>Accelerometry, activity volume and intensity, movement variability, accumulation patterns, fragmentation, sedentary behavior, and 24-hour movement profiles. I am interested in the information contained in movement patterns beyond average activity levels.</p></article>
-<article class="panel"><div class="panel-number">02 · HEALTH</div><h3>Cardiometabolic Health, Mobility &amp; Aging</h3><p>Metabolic syndrome, cardiovascular risk, physical capacity, mobility, and functional decline. I aim to examine how behavioral and physiological characteristics relate to heterogeneity in health and aging.</p></article>
-<article class="panel"><div class="panel-number">03 · BIOLOGY</div><h3>Molecular Epidemiology &amp; Biomarkers</h3><p>Integrating wearable-derived phenotypes with physiological and molecular biomarkers, including epigenetic and metabolic measures, is a long-term goal. My current RNA-seq and WGBS experience provides a computational foundation for this direction.</p></article>
-<article class="panel"><div class="panel-number">04 · METHODS</div><h3>Quantitative Epidemiology &amp; Interpretable AI</h3><p>Latent class analysis, complex-survey regression, longitudinal modeling, machine learning, and reproducible bioinformatics. I am also interested in causal inference, robust validation, and bias-aware observational research.</p></article></div>
-<div class="research-note"><h3>Future research direction</h3><p>Can movement patterns and physiological or molecular biomarkers jointly characterize early functional and cardiometabolic changes that are not captured by conventional activity summaries?</p></div></section>
-<section class="wrap content-section" id="projects"><div class="section-heading"><div class="eyebrow">Selected research</div><h2>Research Projects</h2><p>Completed studies and ongoing work, with publication status clearly distinguished.</p></div><div class="project-grid">
-<article class="project"><div class="panel-number">Published · First author</div><h3>Physical Activity Phenotypes &amp; Metabolic Syndrome</h3><p>Population-based analysis of 15,370 Korean adults in KNHANES, using latent class analysis to characterize activity phenotypes and their associations with metabolic syndrome.</p><a class="project-link" href="https://doi.org/10.1186/s12889-026-29957-8" rel="noopener noreferrer" target="_blank">Read the article</a></article>
-<article class="project"><div class="panel-number">Manuscript under review</div><h3>Accelerometer-Derived Movement Patterns in Older Adults</h3><p>Examining movement variability and activity bout duration in relation to metabolic syndrome, with emphasis on dimensions of activity beyond total volume.</p><a class="project-link" href="#manuscripts">Manuscript details</a></article>
-<article class="project"><div class="panel-number">Manuscript under review</div><h3>AI-Driven Athlete Performance Passport</h3><p>Longitudinal performance modeling in elite weightlifting using recurrent neural networks and machine learning to explore risk assessment applications in anti-doping research.</p><a class="project-link" href="#manuscripts">Manuscript details</a></article>
-<article class="project"><div class="panel-number">Computational research</div><h3>Genomics &amp; Epigenomics</h3><p>RNA-seq and whole-genome bisulfite sequencing workflows, differential gene expression, DNA methylation profiling, and reproducible genomic analysis in plant epigenetics.</p><a class="project-link" href="#software">Research software</a></article>
-<article class="project"><div class="panel-number">Research collaboration</div><h3>Digital Health &amp; Rehabilitation</h3><p>Research collaboration with the Department of Rehabilitation Medicine at Kyung Hee University, complementing my interests in physical function and digital health.</p></article>
-<article class="project"><div class="panel-number">Exercise physiology</div><h3>Muscle Health &amp; Exercise Adaptation</h3><p>Research experience through the MyoCare project and coauthored reviews on satellite cells, exercise, nutrition, and age-related muscle health.</p></article></div></section>
-<section class="wrap content-section" id="experience"><div class="section-heading"><div class="eyebrow">Training &amp; appointments</div><h2>Academic &amp; Professional Experience</h2></div><div class="experience-grid">
-<div class="panel"><h3>Education</h3><div class="entry"><div><strong>M.S. in Exercise Physiology</strong><p>Yonsei University · GPA 4.30/4.30</p></div><span>2025–2027 (expected)</span></div><div class="entry"><div><strong>B.S. in Physical Education &amp; B.A. in Economics</strong><p>Yonsei University · Top 7.7% of graduating cohort</p></div><span>2019–2023</span></div></div>
-<div class="panel"><h3>Research &amp; Professional Appointments</h3><div class="entry"><div><strong>Researcher</strong><p>Department of Physical Education, Yonsei University</p></div><span>2025–present</span></div><div class="entry"><div><strong>Bioinformatician</strong><p>School of Biological Sciences, Seoul National University</p></div><span>2026–present</span></div><div class="entry"><div><strong>Research Collaborator</strong><p>Department of Rehabilitation Medicine, Kyung Hee University</p></div><span>2026–present</span></div><div class="entry"><div><strong>Researcher</strong><p>Frontier Research Institute of Convergence Sports Science, Yonsei University</p></div><span>2025–present</span></div><div class="entry"><div><strong>Researcher</strong><p>MyoCare Research Project</p></div><span>2025–2026</span></div><div class="entry"><div><strong>Research Assistant</strong><p>Department of Physical Education, Yonsei University</p></div><span>2021–2024</span></div></div>
-<div class="panel"><h3>Teaching &amp; Academic Service</h3><div class="entry"><div><strong>Teaching Assistant, Health Education</strong><p>Yonsei University</p></div><span>Spring 2025, 2026</span></div><div class="entry"><div><strong>Teaching Assistant, Exercise Physiology</strong><p>Yonsei University</p></div><span>Fall 2025, 2026</span></div><div class="entry"><div><strong>Journal Reviewer</strong><p>Journal of Activity, Sedentary and Sleep Behaviors</p></div></div></div>
-<div class="panel"><h3>Honors &amp; Leadership</h3><div class="entry"><div><strong>Dissertation Fellowship</strong><p>Yonsei University</p></div><span>2027</span></div><div class="entry"><div><strong>Full Graduate Scholarship</strong><p>Yonsei University</p></div><span>2025–2027</span></div><div class="entry"><div><strong>Jinri Scholarship for Academic Excellence</strong><p>Yonsei University</p></div><span>2020, 2021, 2022</span></div><div class="entry"><div><strong>Active-Duty Officer, Republic of Korea Marine Corps</strong><p>Honorably discharged as First Lieutenant (Reserves)</p></div><span>2023–2025</span></div><div class="entry"><div><strong>ROTC Cadet, Republic of Korea</strong></div><span>2021–2023</span></div></div></div>
-<div class="research-note"><h3>Quantitative &amp; computational training</h3><p><strong>Programming and analysis:</strong> Python, R, Stata, MATLAB, Tableau. <strong>Coursework:</strong> Calculus, Linear Algebra, Mathematical Statistics, Real Analysis, Econometrics, Mathematical Economics, Game Theory, Financial Engineering, Business Analytics, and Review Synthesis and Meta-Analysis for Sport Science Research.</p><p><strong>Languages:</strong> Korean (native), English (fluent), Japanese (intermediate). <strong>Certification:</strong> KBO Official Scorer.</p></div></section><section class="wrap content-section" id="publications">
-<div class="section-heading">
-<h2>Publications &amp; Manuscripts</h2>
-<p>Peer-reviewed publications are listed separately from manuscripts that have not yet been published.</p>
-</div>
-<h3 class="pub-group-title">Peer-reviewed Publications</h3>
-<article class="publication featured-listing">
-<span class="status">Featured · BMC Public Health · October 2026 · First author</span>
-<h3>Physical Activity Phenotypes Identified by Latent Class Analysis and Their Associations with Metabolic Syndrome Among Korean Adults</h3>
-<p class="citation"><strong>Ju, Y.</strong>, Lee, J., Kim, D.-H., &amp; Suh, S.-H. (2026). <em>BMC Public Health</em>.<br/>
-          DOI: <a href="https://doi.org/10.1186/s12889-026-29957-8" rel="noopener noreferrer" target="_blank">10.1186/s12889-026-29957-8</a>
-</p>
-<p>Latent class analysis of 15,370 adults in KNHANES 2022–2024 identified four reproducible physical activity phenotypes. Compared with Inactive adults, Active All-rounders had lower odds of metabolic syndrome (adjusted OR 0.63, 95% CI 0.56–0.71).</p>
-</article>
-<article class="publication">
-<span class="status status-neutral">Published · 2026 · Coauthor</span>
-<h3>A Review of the Effects of Aging and Exercise on Satellite Cells and Sarcopenia</h3>
-<p class="citation">Kim, Y.-H., Lee, J.-H., <strong>Ju, Y.</strong>, &amp; Suh, S.-H. (2026). <em>Journal of Coaching Development</em>, 28(2), 116–126.<br/>
-          DOI: <a href="https://doi.org/10.47684/jcd.2026.02.28.2.116" rel="noopener noreferrer" target="_blank">10.47684/jcd.2026.02.28.2.116</a>
-</p>
-</article>
-<article class="publication">
-<span class="status status-neutral">Published · 2026 · Coauthor</span>
-<h3>N-Lactoyl-Phenylalanine (Lac-Phe): Biosynthetic Mechanisms and Exercise Responses—Implications for Anti-Obesity Effects and Exercise-Based Weight Management Interventions</h3>
-<p class="citation">Lee, J.-H., Kim, Y.-H., <strong>Ju, Y.</strong>, &amp; Suh, S.-H. (2026). <em>Journal of Coaching Development</em>, 28(2), 87–95.<br/>
-          DOI: <a href="https://doi.org/10.47684/jcd.2026.02.28.2.87" rel="noopener noreferrer" target="_blank">10.47684/jcd.2026.02.28.2.87</a>
-</p>
-</article>
-<article class="publication">
-<span class="status status-neutral">Published · 2025 · Coauthor</span>
-<h3>A Review of Satellite Cell Responses to Exercise and Nutritional Interventions</h3>
-<p class="citation">Kim, Y.-H., Lee, J.-H., <strong>Ju, Y.</strong>, Oh, M., &amp; Suh, S.-H. (2025). <em>Journal of Coaching Development</em>, 27(10), 299–313.<br/>
-          DOI: <a href="https://doi.org/10.47684/jcd.2025.10.27.10.299" rel="noopener noreferrer" target="_blank">10.47684/jcd.2025.10.27.10.299</a>
-</p>
-</article>
-<article class="publication">
-<span class="status status-neutral">Published · 2025 · Coauthor</span>
-<h3>Resistance Exercise and Protein Supplementation Strategies to Overcome Anabolic Resistance in Aging Muscle: A Review</h3>
-<p class="citation">Lee, J.-H., Kim, Y.-H., <strong>Ju, Y.</strong>, Oh, M., &amp; Suh, S.-H. (2025). <em>Journal of Coaching Development</em>, 27(10), 314–328.<br/>
-          DOI: <a href="https://doi.org/10.47684/jcd.2025.10.27.10.314" rel="noopener noreferrer" target="_blank">10.47684/jcd.2025.10.27.10.314</a>
-</p>
-</article>
-<article class="publication">
-<span class="status status-neutral">Published · 2023 · First author</span>
-<h3>Clustering Rookie Korean Baseball Pitcher and Predicting Potential by Use of Machine Learning</h3>
-<p class="citation"><strong>Ju, Y.</strong>, Ryoo, H., &amp; Suh, S.-H. (2023). <em>Journal of Coaching Development</em>, 25(2), 190–197.<br/>
-          DOI: <a href="https://doi.org/10.47684/jcd.2023.03.25.2.190" rel="noopener noreferrer" target="_blank">10.47684/jcd.2023.03.25.2.190</a>
-</p>
-</article>
-<h3 class="pub-group-title manuscript-heading" id="manuscripts">Manuscripts Under Review</h3>
-<article class="publication"><span class="status status-neutral">Under review · First author · Not published</span><h3>Accelerometer-Derived Movement Variability and Activity Bout Duration in Relation to Metabolic Syndrome Among Older Korean Adults</h3><p class="citation"><strong>Ju, Y.</strong>, Lee, J., &amp; Suh, S.-H. <em>Experimental Gerontology</em>.</p><p>Examines accelerometer-derived movement variability and bout duration in relation to metabolic syndrome among older adults.</p></article><article class="publication"><span class="status status-neutral">Under review · First author · Not published</span><h3>Artificial Intelligence–Driven Athlete Performance Passport to Enhance Anti-Doping Strategies in Elite Male Weightlifting</h3><p class="citation"><strong>Ju, Y.</strong>, Kim, D.-H., &amp; Suh, S.-H. <em>BMC Sports Science, Medicine and Rehabilitation</em>.</p><p>Investigates longitudinal performance modeling and AI-based risk assessment for anti-doping research.</p></article></section>
-<!-- Patents is part of THIS page. The menu link #patents scrolls here. -->
-<section class="wrap content-section" id="patents">
-<div class="section-heading">
-<h2>Patents</h2>
-<p>Intellectual property related to AI-based sports analytics and anti-doping research.</p>
-</div>
-<article class="publication">
-<span class="status">Korean Patent Application · Pending</span>
-<h3>Method and Apparatus for Determining Doping Using Artificial Intelligence Model</h3>
-<p class="citation">Korean Patent Application No. <strong>10-2026-0208351</strong> · Filed October 2026 · Republic of Korea</p>
-<p>This patent application concerns an artificial-intelligence-based method and apparatus for assessing doping status in the context of athlete performance and anti-doping analysis. </p>
-</article>
-</section>
-<section class="wrap content-section" id="software">
-<div class="section-heading">
-<h2>Research Software</h2>
-<p>Computational tools developed for reproducible biological data analysis.</p>
-</div>
-<div class="panel software-layout">
-<!-- Keep ytwgbs_screenshot.PNG in the same GitHub Pages folder as index.html. -->
-<img alt="MethylDotbogi WGBS analysis software interface" class="software-image" height="190" loading="lazy" src="ytwgbs_screenshot.PNG" width="315"/>
-<div>
-<h3>MethylDotbogi (2026)</h3>
-<p>A Python/R-based graphical tool for whole-genome bisulfite sequencing (WGBS) analysis and visualization, developed to support accessible and reproducible DNA methylation workflows.</p>
-<p>Features include methylation profiling, candidate region analysis, genomic annotation, gene and transposable-element metaplots, and chromosome-wide visualization.</p>
-<div aria-label="Software technologies" class="tech-tags">
-<span>Python</span><span>R</span><span>WGBS</span><span>DNA methylation</span><span>Bioinformatics</span>
-</div><p class="software-doi"><a href="https://doi.org/10.5281/zenodo.23902844" rel="noopener noreferrer" target="_blank">Software release on Zenodo · DOI: 10.5281/zenodo.23902844</a></p>
-</div>
-</div>
-</section>
-<section class="wrap content-section" id="presentations"><div class="section-heading"><div class="eyebrow">Scientific communication</div><h2>Selected Conference Presentations</h2></div><div class="panel"><div class="entry"><div><strong>Artificial intelligence-driven athlete performance passport for enhancing anti-doping strategies in elite male weightlifting</strong><p>Ju, Y. &amp; Suh, S.-H. · 31st Annual Congress of the European College of Sport Science (ECSS), Lausanne, Switzerland.</p></div><span>2026</span></div><div class="entry"><div><strong>Integrating clinical steroid signatures into anti-doping strategies</strong><p>Xu, Y., Ju, Y., Jung, S., Park, S., Suh, S.-H., &amp; Choi, M. H. · Cologne Workshop on Doping Analysis, Cologne, Germany.</p></div><span>2026</span></div><div class="entry"><div><strong>Artificial intelligence-driven athlete performance passport for elite male weightlifting</strong><p>Ju, Y. &amp; Suh, S.-H. · 67th Sports Medicine Conference, Seoul, Korea.</p></div><span>2025</span></div></div></section><section class="wrap content-section" id="contact">
-<div class="section-heading"><h2>Contact</h2></div>
-<div class="contact-panel">
-<p>For research inquiries or potential collaborations, please feel free to get in touch.</p>
-<a href="mailto:wndbsxo1116@yonsei.ac.kr">wndbsxo1116@yonsei.ac.kr</a><br/>
-<span style="color:var(--muted); font-size:13px;">Yonsei University · Seoul, South Korea</span>
-</div>
-</section>
-</main>
-<footer>
-<div class="wrap footer-rule">© 2026 Yuntae Ju · Academic website · CV updated November 27, 2026</div>
-</footer>
-</body>
+    .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    @media (max-width: 760px) { .project-grid { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+ </head>
+ <body>
+  <header class="site-header">
+   <nav aria-label="Main navigation" class="wrap nav-inner">
+    <a class="brand" href="#home">
+     Yuntae Ju
+    </a>
+    <div class="nav-links">
+     <a href="#about">
+      About
+     </a>
+     <a href="#research">
+      Research
+     </a>
+     <a href="#projects">
+      Projects
+     </a>
+     <a href="#publications">
+      Publications
+     </a>
+     <a href="#patents">
+      Patents
+     </a>
+     <a href="#software">
+      Software
+     </a>
+     <a href="#contact">
+      Contact
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section class="hero" id="home">
+    <div class="wrap hero-inner">
+     <!-- Keep profile.jpg in the same GitHub Pages folder as index.html. -->
+     <img alt="Portrait of Yuntae Ju" class="profile-photo" height="188" src="profile.jpg" width="188"/>
+     <div>
+      <div class="eyebrow">
+       Researcher · Yonsei University
+      </div>
+      <h1>
+       Yuntae Ju
+      </h1>
+      <p class="hero-subtitle">
+       Physical Activity Epidemiology
+       <br/>
+       Cardiometabolic Health &amp; Healthy Aging
+      </p>
+      <p class="hero-description">
+       I study how physical activity and everyday movement shape cardiometabolic health, physical function, and aging. My research connects exercise physiology with population-based epidemiology, wearable data, and molecular biomarkers.
+      </p>
+      <div class="action-row">
+       <a class="button button-primary" href="#research">
+        Research Interests
+       </a>
+       <a class="button button-outline" href="Yuntae_Ju_CV.pdf" rel="noopener noreferrer" target="_blank">
+        CV (PDF)
+       </a>
+       <a class="button button-outline" href="https://scholar.google.com/citations?hl=en&amp;user=ABHRcfkAAAAJ" rel="noopener noreferrer" target="_blank">
+        Google Scholar
+       </a>
+      </div>
+     </div>
+    </div>
+   </section>
+   <div aria-label="Research themes" class="focus-strip">
+    <div class="wrap focus-strip-inner">
+     <strong>
+      Research focus
+     </strong>
+     <span class="chip">
+      Physical Activity &amp; Wearables
+     </span>
+     <span class="chip">
+      Mobility &amp; Physical Function
+     </span>
+     <span class="chip">
+      Cardiometabolic Epidemiology
+     </span>
+     <span class="chip">
+      Healthy Aging
+     </span>
+     <span class="chip">
+      Omics &amp; Bioinformatics
+     </span>
+    </div>
+   </div>
+   <section class="wrap content-section" id="about">
+    <div class="section-heading">
+     <h2>
+      About Me
+     </h2>
+    </div>
+    <div class="prose">
+     <p>I am a researcher at <strong>Yonsei University</strong> with a background in exercise physiology and economics. My research focuses on <strong>physical activity epidemiology, cardiometabolic health, and healthy aging</strong>.</p>
+     <p>I am particularly interested in what the timing, variability, and accumulation of everyday movement can reveal about health beyond total physical activity volume. I use population-based data, accelerometry, statistical modeling, and machine learning to investigate these questions.</p>
+     <p>Building on my experience in exercise physiology and bioinformatics, I aim to integrate wearable-derived movement patterns with physiological and molecular biomarkers to better understand individual differences in cardiometabolic health and aging.</p>
+    </div>
+   </section>
+   <section class="wrap content-section" id="research">
+    <div class="section-heading">
+     <h2>
+      Research Interests
+     </h2>
+     <p>
+      Questions and methods connecting movement, physiology, disease risk, and aging.
+     </p>
+    </div>
+    <div class="research-grid">
+     <article class="panel">
+      <div class="panel-number">
+       01 · MOVEMENT
+      </div>
+      <h3>
+       Physical Activity &amp; Wearable Phenotyping
+      </h3>
+      <p>
+       Accelerometer-derived activity patterns, sedentary behavior, movement variability, and activity bout structure.
+      </p>
+     </article>
+     <article class="panel">
+      <div class="panel-number">
+       02 · AGING
+      </div>
+      <h3>
+       Cardiometabolic Health &amp; Healthy Aging
+      </h3>
+      <p>
+       How movement relates to metabolic health, mobility, physical function, and changes across the life course.
+      </p>
+     </article>
+     <article class="panel">
+      <div class="panel-number">
+       03 · METHODS
+      </div>
+      <h3>
+       Quantitative Epidemiology &amp; Machine Learning
+      </h3>
+      <p>
+       Population-based analyses, longitudinal modeling, interpretable machine learning, and causal inference as a developing research interest.
+      </p>
+     </article>
+     <article class="panel">
+      <div class="panel-number">
+       04 · BIOLOGY
+      </div>
+      <h3>
+       Molecular Epidemiology &amp; Bioinformatics
+      </h3>
+      <p>
+       Gene expression and DNA methylation analysis, with an interest in linking movement behavior to physiological and molecular biomarkers.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section class="wrap content-section" id="projects">
+    <div class="section-heading">
+     <h2>
+      Research Projects
+     </h2>
+     <p>
+      Selected research and ongoing work.
+     </p>
+    </div>
+    <div class="project-grid">
+     <article class="project">
+      <h3>
+       Physical Activity Phenotypes &amp; Metabolic Health
+      </h3>
+      <p>
+       Population-based analyses of KNHANES to characterize activity patterns and their associations with metabolic syndrome.
+      </p>
+     </article>
+     <article class="project">
+      <h3>
+       Accelerometry &amp; Functional Aging
+      </h3>
+      <p>
+       Investigating movement variability and activity bout duration in relation to metabolic health among older adults.
+      </p>
+     </article>
+     <article class="project">
+      <h3>
+       AI &amp; Athlete Performance Passport
+      </h3>
+      <p>
+       Longitudinal performance modeling and interpretable machine learning for anti-doping research.
+      </p>
+     </article>
+     <article class="project">
+      <h3>
+       Genomics &amp; Epigenomics
+      </h3>
+      <p>
+       RNA-seq and whole-genome bisulfite sequencing analysis, including gene expression and DNA methylation in plant epigenetics.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section class="wrap content-section" id="publications">
+    <div class="section-heading">
+     <h2>
+      Publications &amp; Manuscripts
+     </h2>
+     <p>
+      Peer-reviewed publications are listed separately from manuscripts that have not yet been published.
+     </p>
+    </div>
+    <h3 class="pub-group-title">
+     Peer-reviewed Publications
+    </h3>
+    <article class="publication featured">
+     <span class="status">
+      Featured publication · First author · 2026
+     </span>
+     <h3>
+      Physical Activity Phenotypes Identified by Latent Class Analysis and Their Associations with Metabolic Syndrome Among Korean Adults
+     </h3>
+     <p class="citation">
+      Ju, Y., Lee, J., Kim, D.-H., &amp; Suh, S.-H. (2026).
+      <em>
+       BMC Public Health
+      </em>
+      .
+      <br/>
+      DOI:
+      <a href="https://doi.org/10.1186/s12889-026-29957-8" rel="noopener noreferrer" target="_blank">
+       10.1186/s12889-026-29957-8
+      </a>
+     </p>
+     <p>
+      Identified four physical activity phenotypes among 15,370 Korean adults and evaluated their associations with metabolic syndrome.
+     </p>
+    </article>
+    <article class="publication">
+     <span class="status status-neutral">
+      Published · 2026 · Coauthor
+     </span>
+     <h3>
+      A Review of the Effects of Aging and Exercise on Satellite Cells and Sarcopenia
+     </h3>
+     <p class="citation">
+      Kim, Y.-H., Lee, J.-H., Ju, Y., &amp; Suh, S.-H. (2026).
+      <em>
+       Journal of Coaching Development
+      </em>
+      , 28(2), 116–126.
+      <br/>
+      DOI:
+      <a href="https://doi.org/10.47684/jcd.2026.02.28.2.116" rel="noopener noreferrer" target="_blank">
+       10.47684/jcd.2026.02.28.2.116
+      </a>
+     </p>
+    </article>
+    <article class="publication">
+     <span class="status status-neutral">
+      Published · 2026 · Coauthor
+     </span>
+     <h3>
+      N-Lactoyl-Phenylalanine (Lac-Phe): Biosynthetic Mechanisms and Exercise Responses—Implications for Anti-Obesity Effects and Exercise-Based Weight Management Interventions
+     </h3>
+     <p class="citation">
+      Lee, J.-H., Kim, Y.-H., Ju, Y., &amp; Suh, S.-H. (2026).
+      <em>
+       Journal of Coaching Development
+      </em>
+      , 28(2), 87–95.
+      <br/>
+      DOI:
+      <a href="https://doi.org/10.47684/jcd.2026.02.28.2.87" rel="noopener noreferrer" target="_blank">
+       10.47684/jcd.2026.02.28.2.87
+      </a>
+     </p>
+    </article>
+    <article class="publication">
+     <span class="status status-neutral">
+      Published · 2025 · Coauthor
+     </span>
+     <h3>
+      A Review of Satellite Cell Responses to Exercise and Nutritional Interventions
+     </h3>
+     <p class="citation">
+      Kim, Y.-H., Lee, J.-H., Ju, Y., Oh, M., &amp; Suh, S.-H. (2025).
+      <em>
+       Journal of Coaching Development
+      </em>
+      , 27(10), 299–313.
+      <br/>
+      DOI:
+      <a href="https://doi.org/10.47684/jcd.2025.10.27.10.299" rel="noopener noreferrer" target="_blank">
+       10.47684/jcd.2025.10.27.10.299
+      </a>
+     </p>
+    </article>
+    <article class="publication">
+     <span class="status status-neutral">
+      Published · 2025 · Coauthor
+     </span>
+     <h3>
+      Resistance Exercise and Protein Supplementation Strategies to Overcome Anabolic Resistance in Aging Muscle: A Review
+     </h3>
+     <p class="citation">
+      Lee, J.-H., Kim, Y.-H., Ju, Y., Oh, M., &amp; Suh, S.-H. (2025).
+      <em>
+       Journal of Coaching Development
+      </em>
+      , 27(10), 314–328.
+      <br/>
+      DOI:
+      <a href="https://doi.org/10.47684/jcd.2025.10.27.10.314" rel="noopener noreferrer" target="_blank">
+       10.47684/jcd.2025.10.27.10.314
+      </a>
+     </p>
+    </article>
+    <article class="publication">
+     <span class="status status-neutral">
+      Published · 2023 · First author
+     </span>
+     <h3>
+      Clustering Rookie Korean Baseball Pitcher and Predicting Potential by Use of Machine Learning
+     </h3>
+     <p class="citation">
+      Ju, Y., Ryoo, H., &amp; Suh, S.-H. (2023).
+      <em>
+       Journal of Coaching Development
+      </em>
+      , 25(2), 190–197.
+      <br/>
+      DOI:
+      <a href="https://doi.org/10.47684/jcd.2023.03.25.2.190" rel="noopener noreferrer" target="_blank">
+       10.47684/jcd.2023.03.25.2.190
+      </a>
+     </p>
+    </article>
+    <h3 class="pub-group-title manuscript-heading">
+     Manuscripts in Progress
+    </h3>
+    <article class="publication">
+     <span class="status status-neutral">
+      Under review
+     </span>
+     <h3>
+      Accelerometer-Derived Movement Variability and Activity Bout Duration in Relation to Metabolic Syndrome Among Older Korean Adults
+     </h3>
+     <p class="citation">
+      Ju, Y., Lee, J., &amp; Suh, S.-H.
+      <em>
+       Experimental Gerontology
+      </em>
+      .
+     </p>
+    </article>
+    <article class="publication">
+     <span class="status status-neutral">
+      Under review
+     </span>
+     <h3>
+      Artificial Intelligence–Driven Athlete Performance Passport to Enhance Anti-Doping Strategies in Elite Male Weightlifting
+     </h3>
+     <p class="citation">
+      Ju, Y., Kim, D.-H., &amp; Suh, S.-H.
+      <em>
+       BMC Sports Science, Medicine and Rehabilitation
+      </em>
+      .
+     </p>
+    </article>
+   </section>
+   <!-- Patents is part of THIS page. The menu link #patents scrolls here. -->
+   <section class="wrap content-section" id="patents">
+    <div class="section-heading">
+     <h2>
+      Patents
+     </h2>
+     <p>
+      Intellectual property related to AI-based sports analytics and anti-doping research.
+     </p>
+    </div>
+    <article class="publication">
+     <span class="status">
+      Korean Patent Application · Pending
+     </span>
+     <h3>
+      Method and Apparatus for Determining Doping Using Artificial Intelligence Model
+     </h3>
+     <p class="citation">
+      Korean Patent Application No.
+      <strong>
+       10-2026-0208351
+      </strong>
+      · Filed October 2026 · Republic of Korea
+     </p>
+    </article>
+   </section>
+   <section class="wrap content-section" id="software">
+    <div class="section-heading">
+     <h2>
+      Research Software
+     </h2>
+     <p>
+      Computational tools developed for reproducible biological data analysis.
+     </p>
+    </div>
+    <div class="panel software-layout">
+     <!-- Keep ytwgbs_screenshot.PNG in the same GitHub Pages folder as index.html. -->
+     <img alt="MethylDotbogi WGBS analysis software interface" class="software-image" height="190" loading="lazy" src="ytwgbs_screenshot.PNG" width="315"/>
+     <div>
+      <h3>
+       MethylDotbogi
+      </h3>
+      <p>
+       A Python/R-based tool for automated whole-genome bisulfite sequencing analysis and visualization, including DNA methylation profiling and genomic metaplots.
+      </p>
+      <p>
+       <a href="https://doi.org/10.5281/zenodo.23902844" rel="noopener noreferrer" target="_blank">
+        View software on Zenodo
+       </a>
+      </p>
+      <div aria-label="Software technologies" class="tech-tags">
+       <span>
+        Python
+       </span>
+       <span>
+        R
+       </span>
+       <span>
+        WGBS
+       </span>
+       <span>
+        DNA methylation
+       </span>
+       <span>
+        Bioinformatics
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="wrap content-section" id="contact">
+    <div class="section-heading">
+     <h2>
+      Contact
+     </h2>
+    </div>
+    <div class="contact-panel">
+     <p>
+      For research inquiries or potential collaborations, please feel free to get in touch.
+     </p>
+     <a href="mailto:wndbsxo1116@yonsei.ac.kr">
+      wndbsxo1116@yonsei.ac.kr
+     </a>
+     <br/>
+     <span style="color:var(--muted); font-size:13px;">
+      Yonsei University · Seoul, South Korea
+     </span>
+    </div>
+   </section>
+  </main>
+  <footer>
+   <div class="wrap footer-rule">
+    © 2026 Yuntae Ju. All rights reserved.
+   </div>
+  </footer>
+ </body>
 </html>
